@@ -279,3 +279,23 @@ Read in order with tools/read_chunk.py (cloud copy of text/Hoover.md, md5 1a09e9
 - Principle: a base year that doesn't fit the forecast ratios (NWC 29.6% vs 28% assumed) produces an artificial first-year FCF jump — watch transitions [p.362] — D
 
 stopped p.363
+
+## Resumed 2026-11-27 at p.364 (read in order to END OF BOOK, p.386)
+
+## Chunk 26: p.364–377 (Ch.10 end: ESO deduction, sensitivity analysis, O'Charley's DCF scenarios, Buffett tenets, readings)
+- Future ESO grants are a cost to subtract: estimate the value of grants as a share of sales from the company's history (Example 10.2: 0.5% of sales; O'Charley's about 1%), project 10 years, add a terminal value at long-run growth, discount at WACC, take it after tax, and deduct with outstanding ESOs [p.364–366] — D (worked hypothetical; agrees R-309 option-grant drain)
+- Principle: when a DCF built from public information lands far above the market price ($24.34 vs $7.62 in Example 10.2), ask what you are missing (an SEC probe, a lawsuit, over-optimistic growth) before buying [p.366] — D
+- Principle: run two-factor sensitivity panels; in the example value is sensitive to WACC and costs/sales, insensitive to sales growth and net PPE/sales; worst/best grid corners bound the value ($14.38–$40.65); grids ignore correlations (high costs go with low sales), so build coherent scenarios; most professionals use scenarios, not Monte Carlo [p.367–369] — D
+- Principle: net-debt (cash netted off debt) and excess-cash treatments give about the same value, but net debt skips asking how much cash the business really needs [p.369] — D
+- O'Charley's DCF (March 2005 data): five scenarios from $0.36 to $102.17 a share against a price near $23–25; value hinges on customer visits per existing restaurant and labor cost/sales; at WACC 7.5% and 12% growth about $25, in line with price [p.370–372] — C (one real case, no outcome)
+- Principle: in a pessimistic scenario the full ESO deduction overstates the cost (options would be near worthless) — adjust with common sense [p.370] — D
+- Principle: once the numbers show which one or two operating drivers decide value, shift the research to how likely management's initiatives are to move them [p.372] — C
+- Buffett's 12 tenets (via Hagstrom) applied to O'Charley's: simple business yes; consistent history no; ROE trails industry; owner earnings (= FCF) weak; low margins; FCF yield below WACC fails the "a dollar of market value per dollar retained" test; so Buffett would almost certainly pass [p.372–374] — C (agrees R-312 FCF yield vs WACC)
+- Principle: Bill Miller's view — beat the market by finding stocks whose market expectations are likely to change in a predictable way; messy situations favour the analyst who does the work [p.374] — D
+- Readings recommended (Higgins, Rappaport–Mauboussin, Hagstrom, Lynch) [p.375] — no rule
+- FLAG: Table 10.6–10.9 pages converted as run-together numbers (p.365, 368, 371) — check table p.368; formulas lost operators (p.364–366)
+
+## Chunk 27: p.377–386 (bibliography, index)
+- Bibliography confirms sources behind earlier claims (Asness 2003 "Fight the Fed Model"; Fama-French 1992; Grossman-Stiglitz 1980; Myers-Majluf 1984; Ellis 2002) [p.377–379] — no new rule
+- Index p.381–386: no content
+END OF BOOK (last marker p.386) — Hoover read in full across 2026-11-21 (p.2–363) and 2026-11-27 (p.364–386)
